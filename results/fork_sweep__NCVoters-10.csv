@@ -1,0 +1,8 @@
+dataset,K,theta,components,sc_components,rep_components,rs_distinct,rs_mean_1_minus_ari,rs_disagree_sc,rs_disagree_rep,mb_single_distinct
+NCVoters-10,10,0.2,1,0,1,30,0.879947,0,1,1
+NCVoters-10,10,0.3,2,0,2,30,0.866824,0,2,1
+NCVoters-10,10,0.4,32,22,10,30,0.744906,0,10,1
+NCVoters-10,10,0.5,209,123,86,30,0.472322,0,86,1
+NCVoters-10,10,0.6,228,209,19,30,0.047239,0,19,1
+NCVoters-10,10,0.7,177,175,2,30,0.006836,0,2,1
+NCVoters-10,10,0.8,159,159,0,1,0.0,0,0,1

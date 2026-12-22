@@ -1,0 +1,8 @@
+dataset,K,theta,components,sc_components,rep_components,rs_distinct,rs_mean_1_minus_ari,rs_disagree_sc,rs_disagree_rep,mb_single_distinct
+Alaska-monitor,26,0.2,1,0,1,30,0.936233,0,1,1
+Alaska-monitor,26,0.3,1,0,1,30,0.936116,0,1,1
+Alaska-monitor,26,0.4,2,1,1,30,0.924703,0,1,1
+Alaska-monitor,26,0.5,3,1,2,30,0.874011,0,2,1
+Alaska-monitor,26,0.6,30,18,12,30,0.749735,0,12,1
+Alaska-monitor,26,0.7,69,52,17,30,0.441176,0,17,1
+Alaska-monitor,26,0.8,79,66,13,30,0.216073,0,13,1

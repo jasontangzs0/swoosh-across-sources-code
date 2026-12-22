@@ -1,0 +1,21 @@
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Violations (\%)} & \multicolumn{2}{c}{Tied best partner} & \multicolumn{2}{c}{Outputs in 30 orders} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Dataset & Centroid & Concat & Records & Forks & MB-single & MB-centroid \\
+\midrule
+Geographic & 24.5 & 0.9 & 318 & 4 & 1 & 2 \\
+NC Voters 5 & 21.1 & 0.4 & 903 & 0 & 1 & 30 \\
+NC Voters 10 & 15.7 & 0.6 & 1{,}111 & 0 & 1 & 30 \\
+Alaska camera & 62.4 & 34.2 & 0 & 0 & 1 & 30 \\
+Alaska monitor & 51.9 & 19.0 & 0 & 0 & 1 & 30 \\
+\midrule
+Geographic-H & 27.8 & 1.6 & 345 & 6 & 2 & 30 \\
+NC Voters 5-H & 32.4 & 4.1 & 343 & 1 & 1 & 30 \\
+\midrule
+Synthetic $\rho=0$ & 34.1 & 16.8 & 34 & 0 & 1 & 20 \\
+Synthetic $\rho=0.1$ & 35.1 & 21.0 & 37 & 0 & 1 & 30 \\
+Synthetic $\rho=0.2$ & 39.4 & 23.9 & 5 & 0 & 1 & 30 \\
+Synthetic $\rho=0.4$ & 37.6 & 21.9 & 36 & 0 & 1 & 30 \\
+\bottomrule
+\end{tabular*}

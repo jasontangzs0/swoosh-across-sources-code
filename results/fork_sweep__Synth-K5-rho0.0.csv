@@ -1,0 +1,8 @@
+dataset,K,theta,components,sc_components,rep_components,rs_distinct,rs_mean_1_minus_ari,rs_disagree_sc,rs_disagree_rep,mb_single_distinct
+Synth-K5-rho0.0,5,0.2,1,0,1,30,0.899705,0,1,1
+Synth-K5-rho0.0,5,0.3,27,25,2,30,0.744063,0,2,1
+Synth-K5-rho0.0,5,0.4,212,181,31,30,0.274227,0,31,1
+Synth-K5-rho0.0,5,0.5,337,320,17,30,0.05259,0,17,1
+Synth-K5-rho0.0,5,0.6,340,333,7,30,0.025117,0,7,1
+Synth-K5-rho0.0,5,0.7,328,324,4,30,0.010658,0,4,1
+Synth-K5-rho0.0,5,0.8,280,279,1,7,0.002265,0,1,1

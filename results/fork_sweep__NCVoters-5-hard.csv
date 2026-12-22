@@ -1,0 +1,8 @@
+dataset,K,theta,components,sc_components,rep_components,rs_distinct,rs_mean_1_minus_ari,rs_disagree_sc,rs_disagree_rep,mb_single_distinct
+"NCVoters-5-hard(c0.4,s0.3)",5,0.2,1,0,1,30,0.924646,0,1,1
+"NCVoters-5-hard(c0.4,s0.3)",5,0.3,2,1,1,30,0.901441,0,1,1
+"NCVoters-5-hard(c0.4,s0.3)",5,0.4,55,24,31,30,0.774507,0,31,1
+"NCVoters-5-hard(c0.4,s0.3)",5,0.5,216,113,103,30,0.576565,0,103,1
+"NCVoters-5-hard(c0.4,s0.3)",5,0.6,270,169,101,30,0.291957,0,101,1
+"NCVoters-5-hard(c0.4,s0.3)",5,0.7,266,198,68,30,0.177518,0,68,1
+"NCVoters-5-hard(c0.4,s0.3)",5,0.8,236,191,45,30,0.146896,0,45,1

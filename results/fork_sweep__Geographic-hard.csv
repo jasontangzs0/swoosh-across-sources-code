@@ -1,0 +1,8 @@
+dataset,K,theta,components,sc_components,rep_components,rs_distinct,rs_mean_1_minus_ari,rs_disagree_sc,rs_disagree_rep,mb_single_distinct
+"Geographic-hard(c0.4,s0.3)",4,0.2,136,105,31,30,0.547872,0,31,2
+"Geographic-hard(c0.4,s0.3)",4,0.3,305,223,82,30,0.427121,0,82,2
+"Geographic-hard(c0.4,s0.3)",4,0.4,547,437,110,30,0.240419,0,110,2
+"Geographic-hard(c0.4,s0.3)",4,0.5,784,669,115,30,0.130879,0,115,2
+"Geographic-hard(c0.4,s0.3)",4,0.6,879,792,87,30,0.068709,0,87,2
+"Geographic-hard(c0.4,s0.3)",4,0.7,853,798,55,30,0.037005,0,55,1
+"Geographic-hard(c0.4,s0.3)",4,0.8,745,728,17,30,0.012544,0,17,1

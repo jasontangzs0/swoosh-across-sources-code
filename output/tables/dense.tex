@@ -1,0 +1,49 @@
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrrrr@{}}
+\toprule
+Method & Geo$^\ast$ & NCV5 & NCV10 & Cam$^\ast$ & Mon$^\ast$ & Geo-H$^\ast$ & NCV5-H$^\ast$ & $\rho{=}0$ & $\rho{=}.1$ & $\rho{=}.2$ & $\rho{=}.4$ \\
+\midrule
+\multicolumn{12}{@{}l}{\textit{(a) Distinct outputs in 30 random processing orders}} \\[1pt]
+RS & 30 & 30 & 30 & 30 & 30 & 30 & 30 & 30 & 30 & 30 & 30 \\
+RS, own $\theta$ & 30 & 30 & 30 & 30 & 30 & 30 & 30 & 30 & 30 & 30 & 30 \\
+SEQ & 14 & 26 & 30 & 30 & 30 & 18 & 26 & 22 & 26 & 26 & 26 \\
+CLIP & det. & det. & det. & det. & det. & det. & det. & det. & det. & det. & det. \\
+GR & det. & det. & det. & det. & det. & det. & det. & det. & det. & det. & det. \\
+MB-single & 1 & 1 & 1 & 1 & 1 & 2 & 1 & 1 & 1 & 1 & 1 \\
+MB-average & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+MB-complete & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+MB-centroid & 2 & 30 & 30 & 30 & 30 & 30 & 30 & 20 & 30 & 30 & 30 \\
+\midrule
+\multicolumn{12}{@{}l}{\textit{(b) Pairwise F1, mean over orders}} \\[1pt]
+RS & .664 & .939 & .932 & .189 & .114 & .594 & .648 & .948 & .818 & .776 & .712 \\
+RS, own $\theta$ & .947 & .958 & .941 & .237 & .132 & .777 & .678 & .960 & .880 & .819 & .719 \\
+SEQ & .977 & .958 & .969 & .542 & .395 & .846 & .762 & .979 & .912 & .867 & \textbf{.801} \\
+CLIP & .992 & \textbf{.962} & \textbf{.972} & .676 & \textbf{.528} & \textbf{.876} & .774 & \textbf{.986} & \textbf{.928} & .877 & \textbf{.801} \\
+GR & .991 & \textbf{.962} & \textbf{.972} & .593 & .466 & .871 & \textbf{.778} & \textbf{.986} & \textbf{.928} & \textbf{.878} & .799 \\
+MB-single & .991 & \textbf{.962} & \textbf{.972} & .593 & .466 & .871 & .774 & \textbf{.986} & \textbf{.928} & \textbf{.878} & .799 \\
+MB-average & \textbf{.993} & .949 & .952 & .469 & .314 & .868 & .712 & .980 & .922 & .872 & .787 \\
+MB-complete & .992 & .936 & .921 & .320 & .288 & .862 & .651 & .972 & .920 & .863 & .772 \\
+MB-centroid & .973 & .563 & .606 & \textbf{.709} & .450 & .757 & .431 & .901 & .829 & .757 & .726 \\
+\midrule
+\multicolumn{12}{@{}l}{\textit{(c) $k$-tuple F1, mean over orders}} \\[1pt]
+RS & .431 & .794 & .662 & .005 & .014 & .307 & .328 & .911 & .712 & .608 & .494 \\
+RS, own $\theta$ & .846 & .828 & .667 & .024 & .007 & .496 & .349 & .922 & .756 & .649 & .494 \\
+SEQ & .944 & .822 & .696 & .088 & .041 & .639 & .416 & .950 & .831 & .721 & .593 \\
+CLIP & \textbf{.975} & \textbf{.846} & \textbf{.724} & .215 & \textbf{.069} & \textbf{.670} & .441 & \textbf{.974} & \textbf{.868} & \textbf{.759} & \textbf{.618} \\
+GR & .974 & \textbf{.846} & \textbf{.724} & .113 & .040 & .669 & \textbf{.450} & .972 & .862 & .756 & .611 \\
+MB-single & .974 & \textbf{.846} & \textbf{.724} & .113 & .040 & \textbf{.670} & .445 & .972 & .862 & .756 & .611 \\
+MB-average & \textbf{.975} & .787 & .602 & .091 & .022 & .632 & .314 & .949 & .838 & .731 & .573 \\
+MB-complete & .971 & .745 & .499 & .050 & .029 & .609 & .237 & .922 & .834 & .703 & .540 \\
+MB-centroid & .926 & .355 & .299 & \textbf{.275} & .047 & .477 & .165 & .779 & .633 & .525 & .467 \\
+\midrule
+\multicolumn{12}{@{}l}{\textit{(d) $\W/\OPT$, mean over orders ($\ast$: certified lower bound)}} \\[1pt]
+RS & .712 & .982 & .960 & .450 & .501 & .755 & .902 & .977 & .923 & .914 & .924 \\
+RS, own $\theta$ & .955 & .962 & .946 & .433 & .452 & .894 & .865 & .984 & .946 & .938 & .929 \\
+SEQ & .992 & .993 & .995 & .755 & .746 & .976 & .953 & .993 & .986 & .976 & \textbf{.975} \\
+CLIP & \textbf{.999} & \textbf{.998} & \textbf{1.000} & .860 & .823 & .983 & .967 & .998 & .980 & .973 & .962 \\
+GR & \textbf{.999} & \textbf{.998} & \textbf{1.000} & .825 & .813 & \textbf{.988} & \textbf{.972} & \textbf{.998} & \textbf{.988} & \textbf{.981} & .972 \\
+MB-single & \textbf{.999} & \textbf{.998} & \textbf{1.000} & .825 & .813 & .987 & \textbf{.972} & \textbf{.998} & \textbf{.988} & \textbf{.981} & .972 \\
+MB-average & .999 & .980 & .976 & .618 & .552 & .976 & .899 & .989 & .972 & .959 & .946 \\
+MB-complete & .998 & .965 & .937 & .428 & .512 & .962 & .829 & .977 & .961 & .926 & .930 \\
+MB-centroid & .986 & .954 & .969 & \textbf{.908} & \textbf{.833} & .935 & .898 & .966 & .961 & .947 & .937 \\
+\bottomrule
+\end{tabular*}

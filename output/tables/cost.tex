@@ -1,0 +1,21 @@
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}rrrrrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{SC-Swoosh} & \multicolumn{2}{c}{RS, blocked} & \multicolumn{2}{c}{RS} & GR \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(l){9-9}
+$K$ & $n$ & eval. & sec & eval. & sec & eval. & sec & sec \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{(a) NC Voters, $K=5$, $\theta=0.6$}} \\
+5 & 1{,}407 & 15.4K & 0.02 & 8.7K & 0.01 & 572K & 0.22 & 0.00 \\
+5 & 2{,}840 & 31.2K & 0.05 & 16.4K & 0.03 & 2.2M & 0.88 & 0.00 \\
+5 & 7{,}097 & 82.0K & 0.15 & 39.5K & 0.07 & 13.2M & 5.26 & 0.01 \\
+5 & 14{,}199 & 178K & 0.40 & 76.1K & 0.14 & 50.0M & 20.12 & 0.02 \\
+5 & 28{,}523 & 379K & 0.89 & 144K & 0.37 & 185.3M & 77.50 & 0.05 \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{(b) Synthetic, 600 base entities, $\theta=0.5$}} \\
+3 & 1{,}353 & 14.7K & 0.02 & 4.9K & 0.01 & 241K & 0.11 & 0.00 \\
+5 & 2{,}149 & 30.9K & 0.05 & 6.9K & 0.02 & 540K & 0.28 & 0.00 \\
+10 & 4{,}298 & 73.4K & 0.13 & 9.1K & 0.04 & 1.4M & 0.89 & 0.01 \\
+15 & 6{,}528 & 118K & 0.22 & 9.7K & 0.08 & 2.3M & 1.71 & 0.02 \\
+20 & 8{,}630 & 165K & 0.34 & 10.6K & 0.10 & 3.4M & 2.86 & 0.05 \\
+\bottomrule
+\end{tabular*}

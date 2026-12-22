@@ -1,0 +1,8 @@
+dataset,K,theta,components,sc_components,rep_components,rs_distinct,rs_mean_1_minus_ari,rs_disagree_sc,rs_disagree_rep,mb_single_distinct
+Alaska-camera,24,0.2,1,0,1,30,0.895899,0,1,1
+Alaska-camera,24,0.3,1,0,1,30,0.89564,0,1,1
+Alaska-camera,24,0.4,2,1,1,30,0.871,0,1,1
+Alaska-camera,24,0.5,45,28,17,30,0.510613,0,17,1
+Alaska-camera,24,0.6,19,16,3,27,0.139249,0,3,1
+Alaska-camera,24,0.7,6,6,0,1,0.0,0,0,1
+Alaska-camera,24,0.8,0,0,0,1,0.0,0,0,1

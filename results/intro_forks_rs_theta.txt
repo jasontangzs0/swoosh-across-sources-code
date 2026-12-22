@@ -1,0 +1,853 @@
+Geographic, theta* = 0.55, sources = ['http://data.nytimes.com/', 'http://dbpedia.org/', 'http://rdf.freebase.com/', 'http://sws.geonames.org/']
+
+
+--- component of 5 records, 5 R-Swoosh variants ---
+  [627] src=http://data.nytimes.com/ entity=C1578        Cobble Hill (NYC)
+  [628] src=http://sws.geonames.org/ entity=C1578        Cobble Hill
+  [710] src=http://rdf.freebase.com/ entity=C1578        cobble hill brooklyn
+  [904] src=http://dbpedia.org/ entity=C1578        Cobble Hill, Brooklyn
+  [1563] src=http://rdf.freebase.com/ entity=C1822        clinton hill brooklyn
+    score(627,628) = 0.793
+    score(627,710) = 0.671
+    score(627,904) = 0.649
+    score(628,710) = 0.717
+    score(628,904) = 0.669
+    score(710,904) = 0.886
+    score(904,1563) = 0.558
+  R-Swoosh variants: [[627, 628, 710, 904]] | [[627, 710], [628, 904, 1563]] | [[627, 904, 1563], [628, 710]] | [[627, 628, 904, 1563]] | [[627, 628, 710], [904, 1563]]
+  greedy: [[627, 628, 710, 904]]
+
+--- component of 5 records, 5 R-Swoosh variants ---
+  [1181] src=http://rdf.freebase.com/ entity=C3002        ditmas park brooklyn
+  [1816] src=http://data.nytimes.com/ entity=C4543        Park Slope (NYC)
+  [1817] src=http://rdf.freebase.com/ entity=C4543        park slope brooklyn
+  [2039] src=http://dbpedia.org/ entity=C4543        Park Slope, Brooklyn
+  [2717] src=http://sws.geonames.org/ entity=C4543        Park Slope
+    score(1181,2039) = 0.560
+    score(1816,1817) = 0.661
+    score(1816,2039) = 0.641
+    score(1816,2717) = 0.773
+    score(1817,2039) = 0.883
+    score(1817,2717) = 0.697
+    score(2039,2717) = 0.655
+  R-Swoosh variants: [[1181, 1816, 2039], [1817, 2717]] | [[1181, 2039, 2717], [1816, 1817]] | [[1816, 1817, 2039, 2717]] | [[1181, 2039], [1816, 1817, 2717]] | [[1181, 1816, 2039, 2717]]
+  greedy: [[1816, 1817, 2039, 2717]]
+
+--- component of 7 records, 6 R-Swoosh variants ---
+  [832] src=http://data.nytimes.com/ entity=C2117        Madison (Conn)
+  [835] src=http://data.nytimes.com/ entity=C2128        Madison (Wis)
+  [836] src=http://rdf.freebase.com/ entity=C2128        madison
+  [951] src=http://sws.geonames.org/ entity=C2117        Madison
+  [983] src=http://dbpedia.org/ entity=C2117        Madison, Connecticut
+  [2231] src=http://sws.geonames.org/ entity=C2128        Madison
+  [2234] src=http://dbpedia.org/ entity=C2128        Madison, Wisconsin
+    score(832,951) = 0.688
+    score(835,836) = 0.731
+    score(835,2231) = 0.731
+    score(835,2234) = 0.616
+    score(836,983) = 0.581
+    score(836,2231) = 1.000
+    score(836,2234) = 0.610
+    score(951,983) = 0.581
+    score(951,2234) = 0.610
+    score(983,2231) = 0.581
+    score(2231,2234) = 0.610
+  R-Swoosh variants: [[832, 951, 2234], [835, 836, 983, 2231]] | [[832, 836, 951, 983], [835, 2231, 2234]] | [[832, 836, 951, 2234], [835, 983, 2231]] | [[832, 951, 983], [835, 836, 2231, 2234]] | [[835, 836, 951, 983], [2231, 2234]] | [[835, 836, 951, 2234], [983, 2231]]
+  greedy: [[832, 951, 983], [835, 836, 2231, 2234]]
+
+--- component of 8 records, 9 R-Swoosh variants ---
+  [67] src=http://data.nytimes.com/ entity=C156         Punta Gorda (Belize)
+  [68] src=http://rdf.freebase.com/ entity=C156         punta gorda belize
+  [366] src=http://data.nytimes.com/ entity=C931         Punta Gorda (Fla)
+  [367] src=http://dbpedia.org/ entity=C931         Punta Gorda, Florida
+  [841] src=http://sws.geonames.org/ entity=C156         Punta Gorda
+  [1870] src=http://sws.geonames.org/ entity=C931         Punta Gorda
+  [2546] src=http://rdf.freebase.com/ entity=C931         punta gorda
+  [2993] src=http://dbpedia.org/ entity=C156         Punta Gorda, Belize
+    score(67,68) = 0.818
+    score(67,367) = 0.617
+    score(67,841) = 0.719
+    score(67,2993) = 0.777
+    score(68,367) = 0.617
+    score(68,841) = 0.744
+    score(68,2993) = 0.876
+    score(366,367) = 0.681
+    score(366,1870) = 0.798
+    score(366,2546) = 0.797
+    score(366,2993) = 0.618
+    score(367,841) = 0.742
+    score(367,1870) = 0.742
+    score(367,2546) = 0.742
+    score(841,2993) = 0.687
+    score(1870,2546) = 1.000
+    score(1870,2993) = 0.687
+    score(2546,2993) = 0.687
+  R-Swoosh variants: [[67, 68, 367, 1870], [366, 841, 2546, 2993]] | [[67, 841, 2546, 2993], [68, 366, 367, 1870]] | [[67, 1870, 2546, 2993], [68, 366, 367, 841]] | [[67, 367, 841, 2546], [68, 366, 1870, 2993]] | [[67, 367, 1870, 2546], [68, 366, 841, 2993]] | [[67, 68, 841, 2993], [366, 367, 1870, 2546]] | [[67, 68, 1870, 2993], [366, 367, 841, 2546]] | [[67, 367, 841], [68, 366, 2993], [1870, 2546]] | [[67, 68, 367, 841], [366, 1870, 2546, 2993]]
+  greedy: [[67, 68, 841, 2993], [366, 367, 1870, 2546]]
+
+--- component of 8 records, 7 R-Swoosh variants ---
+  [212] src=http://data.nytimes.com/ entity=C502         Long Beach (Calif)
+  [213] src=http://sws.geonames.org/ entity=C502         Long Beach
+  [340] src=http://data.nytimes.com/ entity=C853         Long Beach (NY)
+  [341] src=http://dbpedia.org/ entity=C853         Long Beach, New York
+  [1473] src=http://rdf.freebase.com/ entity=C853         long beach new york
+  [1658] src=http://dbpedia.org/ entity=C502         Long Beach, California
+  [2137] src=http://rdf.freebase.com/ entity=C502         long beach
+  [2835] src=http://sws.geonames.org/ entity=C853         Long Beach
+    score(212,213) = 0.740
+    score(212,341) = 0.588
+    score(212,1658) = 0.693
+    score(212,2137) = 0.739
+    score(213,341) = 0.666
+    score(213,1658) = 0.673
+    score(213,2137) = 0.999
+    score(340,341) = 0.658
+    score(340,1473) = 0.678
+    score(340,1658) = 0.618
+    score(340,2835) = 0.797
+    score(341,1473) = 0.878
+    score(341,2137) = 0.666
+    score(341,2835) = 0.666
+    score(1473,1658) = 0.557
+    score(1473,2835) = 0.701
+    score(1658,2137) = 0.673
+    score(1658,2835) = 0.673
+  R-Swoosh variants: [[212, 341, 1473, 2835], [213, 340, 1658, 2137]] | [[212, 213, 1473, 1658], [340, 341, 2137, 2835]] | [[212, 1473, 1658, 2835], [213, 340, 341, 2137]] | [[212, 341, 2137, 2835], [213, 340, 1473, 1658]] | [[212, 213, 1658, 2137], [340, 341, 1473, 2835]] | [[212, 1658, 2137, 2835], [213, 340, 341, 1473]] | [[212, 213, 341, 2137], [340, 1473, 1658, 2835]]
+  greedy: [[212, 213, 1658, 2137], [340, 341, 1473, 2835]]
+
+--- component of 8 records, 6 R-Swoosh variants ---
+  [311] src=http://data.nytimes.com/ entity=C754         Naples (Italy)
+  [312] src=http://dbpedia.org/ entity=C754         Naples
+  [635] src=http://rdf.freebase.com/ entity=C754         naples
+  [1436] src=http://sws.geonames.org/ entity=C754         Naples
+  [1947] src=http://data.nytimes.com/ entity=C4862        Naples (Fla)
+  [1948] src=http://rdf.freebase.com/ entity=C4862        naples florida
+  [2066] src=http://dbpedia.org/ entity=C4862        Naples, Florida
+  [3004] src=http://sws.geonames.org/ entity=C4862        Naples
+    score(311,312) = 0.690
+    score(311,635) = 0.690
+    score(311,1436) = 0.690
+    score(312,635) = 1.000
+    score(312,1436) = 1.000
+    score(635,1436) = 1.000
+    score(635,2066) = 0.613
+    score(1436,2066) = 0.613
+    score(1947,1948) = 0.616
+    score(1947,2066) = 0.571
+    score(1947,3004) = 0.717
+    score(1948,2066) = 0.847
+    score(1948,3004) = 0.685
+    score(2066,3004) = 0.613
+  R-Swoosh variants: [[311, 312, 635], [1436, 1948, 2066], [1947, 3004]] | [[311, 312, 635], [1436, 1947, 1948, 2066]] | [[311, 312, 1436], [635, 2066, 3004], [1947, 1948]] | [[311, 1436, 1948, 2066], [312, 635], [1947, 3004]] | [[311, 635, 1436, 2066], [1947, 1948, 3004]] | [[311, 312, 635, 1436], [1947, 1948, 2066, 3004]]
+  greedy: [[311, 312, 635, 1436], [1947, 1948, 2066, 3004]]
+
+--- component of 8 records, 6 R-Swoosh variants ---
+  [600] src=http://data.nytimes.com/ entity=C1509        Portland (Me)
+  [601] src=http://sws.geonames.org/ entity=C1509        Portland
+  [688] src=http://rdf.freebase.com/ entity=C1509        portland maine
+  [1465] src=http://data.nytimes.com/ entity=C3713        Portland (Ore)
+  [1466] src=http://dbpedia.org/ entity=C3713        Portland, Oregon
+  [1897] src=http://sws.geonames.org/ entity=C3713        Portland
+  [2135] src=http://dbpedia.org/ entity=C1509        Portland, Maine
+  [2255] src=http://rdf.freebase.com/ entity=C3713        portland
+    score(600,601) = 0.782
+    score(600,688) = 0.636
+    score(600,1466) = 0.604
+    score(600,2135) = 0.599
+    score(601,688) = 0.737
+    score(601,1466) = 0.675
+    score(601,2135) = 0.675
+    score(688,1466) = 0.583
+    score(688,2135) = 0.843
+    score(1465,1466) = 0.632
+    score(1465,1897) = 0.745
+    score(1465,2135) = 0.606
+    score(1465,2255) = 0.745
+    score(1466,1897) = 0.675
+    score(1466,2255) = 0.675
+    score(1897,2135) = 0.675
+    score(1897,2255) = 0.999
+    score(2135,2255) = 0.675
+  R-Swoosh variants: [[600, 601, 688, 2135], [1465, 1466, 1897, 2255]] | [[600, 688, 1897, 2135], [601, 1465, 1466, 2255]] | [[600, 601, 1466, 2255], [688, 1465, 1897, 2135]] | [[600, 601, 688, 1466], [1465, 1897, 2135, 2255]] | [[600, 1897, 2135, 2255], [601, 688, 1465, 1466]] | [[600, 1466, 1897, 2255], [601, 688, 1465, 2135]]
+  greedy: [[600, 601, 688, 2135], [1465, 1466, 1897, 2255]]
+
+--- component of 8 records, 7 R-Swoosh variants ---
+  [633] src=http://data.nytimes.com/ entity=C5436        Garment District (NYC)
+  [634] src=http://dbpedia.org/ entity=C5436        Garment District, Manhattan
+  [1165] src=http://data.nytimes.com/ entity=C2952        Diamond District (NYC)
+  [1166] src=http://dbpedia.org/ entity=C2952        Diamond District
+  [1547] src=http://sws.geonames.org/ entity=C2952        Diamond District
+  [1700] src=http://rdf.freebase.com/ entity=C2506        flatiron district manhattan
+  [2205] src=http://rdf.freebase.com/ entity=C5436        garment district manhattan
+  [2818] src=http://rdf.freebase.com/ entity=C2952        diamond district manhattan
+    score(633,634) = 0.702
+    score(633,2205) = 0.722
+    score(634,1700) = 0.570
+    score(634,2205) = 0.914
+    score(634,2818) = 0.577
+    score(1165,1166) = 0.816
+    score(1165,1547) = 0.817
+    score(1165,2818) = 0.724
+    score(1166,1547) = 0.998
+    score(1166,2818) = 0.740
+    score(1547,2818) = 0.741
+  R-Swoosh variants: [[633, 2205], [634, 2818], [1165, 1166, 1547]] | [[633, 634, 2205], [1165, 1166, 1547, 2818]] | [[633, 2205], [634, 1165, 2818], [1166, 1547]] | [[633, 634, 1700], [1165, 1166, 1547, 2818]] | [[633, 2205], [634, 1165, 1547, 2818]] | [[633, 634, 1547, 2818], [1165, 1166]] | [[633, 2205], [634, 1700], [1165, 1166, 1547, 2818]]
+  greedy: [[633, 634, 2205], [1165, 1166, 1547, 2818]]
+
+--- component of 8 records, 6 R-Swoosh variants ---
+  [642] src=http://data.nytimes.com/ entity=C1631        New Rochelle (NY)
+  [643] src=http://sws.geonames.org/ entity=C1631        New Rochelle
+  [667] src=http://data.nytimes.com/ entity=C1690        La Rochelle (France)
+  [668] src=http://rdf.freebase.com/ entity=C1690        la rochelle
+  [1385] src=http://dbpedia.org/ entity=C1690        La Rochelle
+  [2359] src=http://rdf.freebase.com/ entity=C1631        new rochelle
+  [2433] src=http://sws.geonames.org/ entity=C1690        La Rochelle
+  [2980] src=http://dbpedia.org/ entity=C1631        New Rochelle, New York
+    score(642,643) = 0.838
+    score(642,2359) = 0.838
+    score(642,2980) = 0.715
+    score(643,2359) = 1.000
+    score(643,2980) = 0.747
+    score(667,668) = 0.732
+    score(667,1385) = 0.726
+    score(667,2433) = 0.732
+    score(668,1385) = 0.991
+    score(668,2433) = 1.000
+    score(668,2980) = 0.567
+    score(1385,2433) = 0.991
+    score(2359,2980) = 0.747
+    score(2433,2980) = 0.567
+  R-Swoosh variants: [[642, 643, 2359], [667, 1385], [668, 2433, 2980]] | [[642, 668, 2433, 2980], [643, 2359], [667, 1385]] | [[642, 643, 668, 2980], [667, 1385, 2433]] | [[642, 2359, 2433, 2980], [667, 668, 1385]] | [[642, 643, 2359, 2980], [667, 668, 1385, 2433]] | [[642, 643, 2359], [667, 668, 2433, 2980]]
+  greedy: [[642, 643, 2359, 2980], [667, 668, 1385, 2433]]
+
+--- component of 8 records, 6 R-Swoosh variants ---
+  [708] src=http://data.nytimes.com/ entity=C1828        Granada (Nicaragua)
+  [709] src=http://dbpedia.org/ entity=C1828        Granada, Nicaragua
+  [1000] src=http://sws.geonames.org/ entity=C1828        Granada
+  [1215] src=http://data.nytimes.com/ entity=C3111        Granada (Spain)
+  [1216] src=http://dbpedia.org/ entity=C3111        Granada
+  [1532] src=http://rdf.freebase.com/ entity=C1828        granada nicaragua
+  [1543] src=http://sws.geonames.org/ entity=C3111        Granada
+  [2976] src=http://rdf.freebase.com/ entity=C3111        granada
+    score(708,709) = 0.769
+    score(708,1000) = 0.604
+    score(708,1532) = 0.815
+    score(709,1000) = 0.575
+    score(709,1532) = 0.873
+    score(709,1543) = 0.575
+    score(709,2976) = 0.575
+    score(1000,1532) = 0.627
+    score(1215,1216) = 0.700
+    score(1215,1543) = 0.709
+    score(1215,2976) = 0.696
+    score(1216,1543) = 0.988
+    score(1216,2976) = 0.995
+    score(1543,2976) = 0.983
+  R-Swoosh variants: [[708, 1000], [709, 1215, 1532, 1543], [1216, 2976]] | [[708, 709, 1532, 1543], [1215, 1216, 2976]] | [[708, 1000, 1532], [709, 1215, 1543, 2976]] | [[708, 709, 1000, 2976], [1215, 1216, 1543]] | [[708, 709, 1000, 1532], [1215, 1216, 1543, 2976]] | [[708, 1532], [709, 1000, 2976], [1215, 1216, 1543]]
+  greedy: [[708, 709, 1000, 1532], [1215, 1216, 1543, 2976]]
+
+--- component of 8 records, 5 R-Swoosh variants ---
+  [746] src=http://data.nytimes.com/ entity=C1903        Providence (RI)
+  [747] src=http://dbpedia.org/ entity=C1903        Providence, Rhode Island
+  [1003] src=http://data.nytimes.com/ entity=C2519        Newport (RI)
+  [1004] src=http://rdf.freebase.com/ entity=C2519        newport rhode island
+  [1040] src=http://dbpedia.org/ entity=C2519        Newport, Rhode Island
+  [1645] src=http://rdf.freebase.com/ entity=C1903        providence
+  [2712] src=http://sws.geonames.org/ entity=C2519        Newport
+  [2985] src=http://sws.geonames.org/ entity=C1903        Providence
+    score(746,747) = 0.621
+    score(746,1645) = 0.801
+    score(746,2985) = 0.802
+    score(747,1004) = 0.597
+    score(747,1645) = 0.629
+    score(747,2985) = 0.629
+    score(1003,1004) = 0.595
+    score(1003,1040) = 0.579
+    score(1003,2712) = 0.769
+    score(1004,1040) = 0.883
+    score(1004,2712) = 0.619
+    score(1040,2712) = 0.583
+    score(1645,2985) = 1.000
+  R-Swoosh variants: [[746, 1645], [747, 1004, 2985], [1003, 1040, 2712]] | [[746, 747, 1645, 2985], [1003, 1004, 1040, 2712]] | [[746, 747, 1004, 2712], [1003, 1040], [1645, 2985]] | [[746, 747, 1004, 2985], [1003, 1040, 2712]] | [[746, 1645, 2985], [747, 1003, 1004, 2712]]
+  greedy: [[746, 747, 1645, 2985], [1003, 1004, 1040, 2712]]
+
+--- component of 8 records, 8 R-Swoosh variants ---
+  [1133] src=http://data.nytimes.com/ entity=C2887        Paris (Texas)
+  [1134] src=http://rdf.freebase.com/ entity=C2887        paris texas
+  [1621] src=http://data.nytimes.com/ entity=C4070        Paris (France)
+  [1622] src=http://sws.geonames.org/ entity=C4070        Paris
+  [1788] src=http://rdf.freebase.com/ entity=C4070        paris
+  [1918] src=http://dbpedia.org/ entity=C2887        Paris, Texas
+  [2275] src=http://sws.geonames.org/ entity=C2887        Paris
+  [2513] src=http://dbpedia.org/ entity=C4070        Paris
+    score(1133,1134) = 0.746
+    score(1133,1918) = 0.697
+    score(1133,2275) = 0.633
+    score(1134,1918) = 0.819
+    score(1134,2275) = 0.656
+    score(1621,1622) = 0.661
+    score(1621,1788) = 0.645
+    score(1621,2513) = 0.658
+    score(1622,1788) = 0.977
+    score(1622,1918) = 0.596
+    score(1622,2513) = 0.996
+    score(1788,1918) = 0.596
+    score(1788,2513) = 0.981
+    score(1918,2275) = 0.596
+  R-Swoosh variants: [[1133, 1134], [1621, 1788, 1918, 2275], [1622, 2513]] | [[1133, 1134, 1918, 2275], [1621, 1622, 1788, 2513]] | [[1133, 1134], [1621, 1622, 2513], [1788, 1918, 2275]] | [[1133, 1134, 1622, 1918], [1621, 1788, 2513]] | [[1133, 1134, 2275], [1621, 1622, 1788, 1918]] | [[1133, 1134, 2275], [1621, 1622, 1918], [1788, 2513]] | [[1133, 1788, 1918, 2275], [1621, 1622, 2513]] | [[1133, 1622, 1788, 1918], [1134, 2275], [1621, 2513]]
+  greedy: [[1133, 1134, 1918, 2275], [1621, 1622, 1788, 2513]]
+
+--- component of 8 records, 4 R-Swoosh variants ---
+  [1145] src=http://data.nytimes.com/ entity=C2909        Hamilton Heights (NYC)
+  [1146] src=http://dbpedia.org/ entity=C2909        Hamilton Heights
+  [1188] src=http://rdf.freebase.com/ entity=C2909        hamilton heights manhattan
+  [1446] src=http://sws.geonames.org/ entity=C2909        Hamilton Heights
+  [2100] src=http://data.nytimes.com/ entity=C5203        Morningside Heights (NYC)
+  [2101] src=http://dbpedia.org/ entity=C5203        Morningside Heights, Manhattan
+  [2428] src=http://rdf.freebase.com/ entity=C5203        morningside heights manhattan
+  [2947] src=http://sws.geonames.org/ entity=C5203        Morningside Heights
+    score(1145,1146) = 0.826
+    score(1145,1188) = 0.719
+    score(1145,1446) = 0.826
+    score(1146,1188) = 0.759
+    score(1146,1446) = 1.000
+    score(1188,1446) = 0.758
+    score(1188,2101) = 0.564
+    score(2100,2101) = 0.715
+    score(2100,2428) = 0.738
+    score(2100,2947) = 0.834
+    score(2101,2428) = 0.916
+    score(2101,2947) = 0.726
+    score(2428,2947) = 0.768
+  R-Swoosh variants: [[1145, 1146, 1188, 1446], [2100, 2101, 2428, 2947]] | [[1145, 1146, 1446], [1188, 2100, 2101, 2947]] | [[1145, 1188, 1446, 2101], [2100, 2428, 2947]] | [[1145, 1146], [1188, 1446, 2100, 2101], [2428, 2947]]
+  greedy: [[1145, 1146, 1188, 1446], [2100, 2101, 2428, 2947]]
+
+--- component of 8 records, 4 R-Swoosh variants ---
+  [1268] src=http://data.nytimes.com/ entity=C3245        Nashville (Tenn)
+  [1269] src=http://sws.geonames.org/ entity=C3245        Nashville
+  [1864] src=http://rdf.freebase.com/ entity=C3245        nashville tennessee
+  [2328] src=http://data.nytimes.com/ entity=C5721        Knoxville (Tenn)
+  [2329] src=http://sws.geonames.org/ entity=C5721        Knoxville
+  [2416] src=http://dbpedia.org/ entity=C3245        Nashville, Tennessee
+  [2516] src=http://rdf.freebase.com/ entity=C5721        knoxville
+  [2874] src=http://dbpedia.org/ entity=C5721        Knoxville, Tennessee
+    score(1268,1269) = 0.737
+    score(1268,1864) = 0.675
+    score(1268,2416) = 0.632
+    score(1269,1864) = 0.725
+    score(1269,2416) = 0.650
+    score(1864,2416) = 0.863
+    score(1864,2874) = 0.580
+    score(2328,2329) = 0.748
+    score(2328,2516) = 0.748
+    score(2328,2874) = 0.634
+    score(2329,2516) = 1.000
+    score(2329,2874) = 0.659
+    score(2516,2874) = 0.659
+  R-Swoosh variants: [[1268, 1269, 1864, 2874], [2328, 2329, 2516]] | [[1268, 2416], [1269, 1864, 2328, 2874], [2329, 2516]] | [[1268, 1269, 1864, 2416], [2328, 2329, 2516, 2874]] | [[1268, 1269, 2416], [1864, 2328, 2329, 2874]]
+  greedy: [[1268, 1269, 1864, 2416], [2328, 2329, 2516, 2874]]
+
+--- component of 8 records, 8 R-Swoosh variants ---
+  [1354] src=http://data.nytimes.com/ entity=C3443        Kansas City (Mo)
+  [1355] src=http://rdf.freebase.com/ entity=C3443        kansas city
+  [1890] src=http://dbpedia.org/ entity=C3443        Kansas City, Missouri
+  [1914] src=http://data.nytimes.com/ entity=C4768        Kansas City (Kan)
+  [1915] src=http://rdf.freebase.com/ entity=C4768        kansas city kansas
+  [2935] src=http://dbpedia.org/ entity=C4768        Kansas City, Kansas
+  [2981] src=http://sws.geonames.org/ entity=C4768        Kansas City
+  [2989] src=http://sws.geonames.org/ entity=C3443        Kansas City
+    score(1354,1355) = 0.797
+    score(1354,1890) = 0.658
+    score(1354,1915) = 0.741
+    score(1354,2935) = 0.724
+    score(1354,2981) = 0.762
+    score(1354,2989) = 0.797
+    score(1355,1890) = 0.686
+    score(1355,1914) = 0.756
+    score(1355,2935) = 0.844
+    score(1355,2981) = 0.956
+    score(1355,2989) = 1.000
+    score(1890,1914) = 0.627
+    score(1890,1915) = 0.672
+    score(1890,2981) = 0.686
+    score(1890,2989) = 0.686
+    score(1914,1915) = 0.779
+    score(1914,2935) = 0.725
+    score(1914,2981) = 0.791
+    score(1914,2989) = 0.756
+    score(1915,2935) = 0.823
+    score(1915,2981) = 0.950
+    score(1915,2989) = 0.908
+    score(2935,2981) = 0.844
+    score(2935,2989) = 0.844
+  R-Swoosh variants: [[1354, 1890, 1915, 2981], [1355, 1914, 2935, 2989]] | [[1354, 1915, 2935, 2981], [1355, 1890, 1914, 2989]] | [[1354, 1355, 1890, 2981], [1914, 1915, 2935, 2989]] | [[1354, 1890, 1915, 2989], [1355, 1914, 2935, 2981]] | [[1354, 1355, 2935, 2989], [1890, 1914, 1915, 2981]] | [[1354, 1355, 1890, 2989], [1914, 1915, 2935, 2981]] | [[1354, 1915, 2935, 2989], [1355, 1890, 1914, 2981]] | [[1354, 1355, 2935, 2981], [1890, 1914, 1915, 2989]]
+  greedy: [[1354, 1355, 2935, 2989], [1890, 1914, 1915, 2981]]
+
+--- component of 9 records, 21 R-Swoosh variants ---
+  [205] src=http://rdf.freebase.com/ entity=C480         crown heights brooklyn
+  [400] src=http://data.nytimes.com/ entity=C1021        Prospect Heights (NYC)
+  [401] src=http://sws.geonames.org/ entity=C1021        Prospect Heights
+  [501] src=http://data.nytimes.com/ entity=C1265        Brooklyn Heights (NYC)
+  [502] src=http://sws.geonames.org/ entity=C1265        Brooklyn Heights
+  [658] src=http://dbpedia.org/ entity=C1265        Brooklyn Heights, Brooklyn
+  [989] src=http://dbpedia.org/ entity=C1021        Prospect Heights, Brooklyn
+  [1570] src=http://rdf.freebase.com/ entity=C1265        brooklyn heights brooklyn
+  [2052] src=http://rdf.freebase.com/ entity=C1021        prospect heights brooklyn
+    score(205,501) = 0.654
+    score(205,502) = 0.737
+    score(205,658) = 0.716
+    score(205,989) = 0.582
+    score(400,401) = 0.808
+    score(400,989) = 0.692
+    score(400,2052) = 0.716
+    score(401,989) = 0.693
+    score(401,2052) = 0.744
+    score(501,502) = 0.842
+    score(501,658) = 0.786
+    score(501,989) = 0.592
+    score(501,1570) = 0.821
+    score(501,2052) = 0.589
+    score(502,658) = 0.887
+    score(502,989) = 0.649
+    score(502,1570) = 0.960
+    score(502,2052) = 0.663
+    score(658,1570) = 0.871
+    score(658,2052) = 0.633
+    score(989,1570) = 0.631
+    score(989,2052) = 0.907
+  R-Swoosh variants: [[400, 401], [501, 502, 989, 2052], [658, 1570]] | [[205, 501, 502], [400, 401, 989, 1570], [658, 2052]] | [[205, 501, 658], [400, 502, 989, 2052]] | [[205, 400, 502, 989], [401, 658, 2052], [501, 1570]] | [[205, 401, 501, 989], [400, 2052], [502, 658, 1570]] | [[205, 502, 658], [400, 989, 1570], [401, 501, 2052]] | [[205, 501, 502, 658], [400, 401, 989, 1570]] | [[400, 401], [501, 658, 1570], [502, 989, 2052]] | [[400, 502, 658, 2052], [401, 501, 989, 1570]] | [[400, 502, 989, 1570], [401, 501, 658, 2052]] | [[205, 501, 502, 658], [400, 401, 989, 2052]] | [[205, 501, 502, 989], [400, 401, 2052], [658, 1570]] | [[205, 502, 989], [400, 401, 658, 2052], [501, 1570]] | [[400, 401, 989, 2052], [501, 502, 658, 1570]] | [[205, 501, 658], [400, 502, 989, 1570], [401, 2052]] | [[205, 400, 502, 989], [401, 2052], [501, 658, 1570]] | [[205, 501], [400, 502, 989, 2052], [658, 1570]] | [[205, 502], [400, 989, 1570], [401, 501, 658, 2052]] | [[205, 400, 401, 989], [501, 502, 658, 2052]] | [[205, 400, 502, 989], [401, 501, 658, 2052]] | [[205, 658], [400, 401, 989, 2052], [501, 502, 1570]]
+  greedy: [[400, 401, 989, 2052], [501, 502, 658, 1570]]
+
+--- component of 11 records, 15 R-Swoosh variants ---
+  [116] src=http://data.nytimes.com/ entity=C266         New Orleans (La)
+  [117] src=http://sws.geonames.org/ entity=C266         New Orleans
+  [206] src=http://data.nytimes.com/ entity=C484         Orleans (France)
+  [207] src=http://rdf.freebase.com/ entity=C484         orleans
+  [391] src=http://dbpedia.org/ entity=C266         New Orleans
+  [451] src=http://data.nytimes.com/ entity=C1171        Orleans (Mass)
+  [452] src=http://sws.geonames.org/ entity=C1171        Orleans
+  [684] src=http://dbpedia.org/ entity=C484         Orleans
+  [1807] src=http://dbpedia.org/ entity=C1171        Orleans, Massachusetts
+  [2810] src=http://rdf.freebase.com/ entity=C266         new orleans
+  [2946] src=http://sws.geonames.org/ entity=C484         Orléans
+    score(116,117) = 0.815
+    score(116,391) = 0.805
+    score(116,684) = 0.626
+    score(116,2810) = 0.795
+    score(117,391) = 0.988
+    score(117,684) = 0.735
+    score(117,2810) = 0.975
+    score(206,207) = 0.646
+    score(206,684) = 0.656
+    score(207,684) = 1.000
+    score(207,1807) = 0.580
+    score(207,2946) = 0.716
+    score(391,2810) = 0.986
+    score(451,452) = 0.707
+    score(451,684) = 0.707
+    score(451,1807) = 0.621
+    score(452,684) = 1.000
+    score(452,1807) = 0.580
+    score(684,2810) = 0.735
+    score(684,2946) = 0.727
+  R-Swoosh variants: [[116, 117, 391, 2810], [207, 451, 684, 2946], [452, 1807]] | [[116, 117, 391, 2810], [206, 207, 452, 1807], [451, 684, 2946]] | [[116, 117, 684, 2810], [206, 207, 1807, 2946], [451, 452]] | [[116, 117, 391], [206, 207, 452, 1807], [451, 684, 2810, 2946]] | [[116, 391, 2810], [117, 206, 684], [207, 451, 452, 1807]] | [[116, 117, 391, 2810], [206, 207, 1807, 2946], [451, 452, 684]] | [[116, 391], [117, 206, 684, 2810], [207, 451, 1807, 2946]] | [[116, 117, 684, 2810], [207, 451, 1807, 2946]] | [[116, 117, 391, 2810], [206, 207, 684, 2946], [451, 452, 1807]] | [[116, 117, 391], [206, 684, 2810, 2946], [207, 451, 452, 1807]] | [[116, 117, 391, 2810], [206, 684, 2946], [207, 451, 452, 1807]] | [[116, 117, 391, 2810], [206, 452, 684], [207, 451, 1807, 2946]] | [[116, 391], [117, 451, 684, 2810], [206, 207, 452, 1807]] | [[116, 117, 391, 2810], [207, 451, 452, 684]] | [[116, 117, 391, 2810], [206, 207, 452, 684], [451, 1807]]
+  greedy: [[116, 117, 391, 2810], [207, 451, 452, 684]]
+
+--- component of 11 records, 15 R-Swoosh variants ---
+  [150] src=http://data.nytimes.com/ entity=C345         San Juan (Puerto Rico)
+  [151] src=http://sws.geonames.org/ entity=C345         San Juan
+  [682] src=http://data.nytimes.com/ entity=C1729        Rincon (Puerto Rico)
+  [683] src=http://rdf.freebase.com/ entity=C1729        rincon puerto rico
+  [693] src=http://dbpedia.org/ entity=C345         San Juan, Puerto Rico
+  [1866] src=http://rdf.freebase.com/ entity=C345         san juan puerto rico
+  [1893] src=http://data.nytimes.com/ entity=C4714        San German (Puerto Rico)
+  [1894] src=http://dbpedia.org/ entity=C4714        San German, Puerto Rico
+  [2497] src=http://sws.geonames.org/ entity=C1729        Rincon
+  [2529] src=http://dbpedia.org/ entity=C1729        Rincon, Puerto Rico
+  [2774] src=http://rdf.freebase.com/ entity=C4714        san german puerto rico
+    score(150,151) = 0.625
+    score(150,693) = 0.803
+    score(150,1866) = 0.788
+    score(150,1894) = 0.569
+    score(151,693) = 0.628
+    score(151,1866) = 0.615
+    score(682,683) = 0.809
+    score(682,2497) = 0.560
+    score(682,2529) = 0.765
+    score(683,693) = 0.555
+    score(683,2497) = 0.551
+    score(683,2529) = 0.870
+    score(693,1866) = 0.902
+    score(693,1893) = 0.563
+    score(693,2774) = 0.649
+    score(1866,1894) = 0.639
+    score(1866,2529) = 0.560
+    score(1893,1894) = 0.817
+    score(1893,2774) = 0.753
+    score(1894,2774) = 0.909
+  R-Swoosh variants: [[150, 151, 1866, 1894], [682, 683, 693, 2497], [1893, 2774]] | [[150, 151, 683, 693], [682, 1866, 2497, 2529], [1893, 1894, 2774]] | [[150, 151, 1866], [682, 2529], [683, 693, 1893, 2497], [1894, 2774]] | [[150, 151, 1894, 2774], [682, 1866, 2497, 2529], [683, 693, 1893]] | [[150, 693, 2774], [151, 1866, 1893, 1894], [682, 683, 2497, 2529]] | [[150, 683, 693, 2497], [151, 682, 1866, 2529], [1893, 1894, 2774]] | [[150, 1866, 1894], [151, 693, 1893, 2774], [682, 683, 2497, 2529]] | [[150, 1866, 1894], [151, 683, 693], [682, 2497, 2529], [1893, 2774]] | [[150, 151, 1866, 2529], [682, 683, 693, 2497], [1893, 1894, 2774]] | [[150, 151, 693, 2774], [682, 683, 2497], [1866, 2529], [1893, 1894]] | [[150, 151, 1894, 2774], [682, 683, 2497, 2529], [693, 1866, 1893]] | [[150, 1894, 2774], [151, 683, 693, 1893], [682, 1866, 2497, 2529]] | [[150, 151, 1866, 1894], [682, 683, 2497, 2529], [693, 1893, 2774]] | [[150, 1894, 2774], [151, 693, 1866, 1893], [682, 683, 2497, 2529]] | [[150, 151, 693, 1866], [682, 683, 2497, 2529], [1893, 1894, 2774]]
+  greedy: [[150, 151, 693, 1866], [682, 683, 2497, 2529], [1893, 1894, 2774]]
+
+--- component of 11 records, 7 R-Swoosh variants ---
+  [432] src=http://data.nytimes.com/ entity=C1115        Chinatown (NYC)
+  [433] src=http://dbpedia.org/ entity=C1115        Chinatown, Manhattan
+  [512] src=http://data.nytimes.com/ entity=C1290        Inwood (NYC)
+  [513] src=http://dbpedia.org/ entity=C1290        Inwood, Manhattan
+  [1763] src=http://data.nytimes.com/ entity=C4422        Manhattan (NYC)
+  [1912] src=http://rdf.freebase.com/ entity=C1115        chinatown manhattan
+  [2026] src=http://rdf.freebase.com/ entity=C5057        carnegie hill manhattan
+  [2280] src=http://dbpedia.org/ entity=C4422        Manhattan
+  [2651] src=http://sws.geonames.org/ entity=C1115        Chinatown
+  [2821] src=http://rdf.freebase.com/ entity=C1290        inwood manhattan
+  [3021] src=http://sws.geonames.org/ entity=C1290        Inwood
+    score(432,433) = 0.635
+    score(432,1912) = 0.656
+    score(432,2651) = 0.773
+    score(433,1912) = 0.882
+    score(433,2651) = 0.648
+    score(512,513) = 0.582
+    score(512,2821) = 0.598
+    score(512,3021) = 0.705
+    score(513,2821) = 0.867
+    score(513,3021) = 0.571
+    score(1763,2280) = 0.704
+    score(1912,2280) = 0.566
+    score(1912,2651) = 0.696
+    score(2026,2280) = 0.564
+    score(2280,2821) = 0.576
+    score(2821,3021) = 0.617
+  R-Swoosh variants: [[432, 433, 2651], [512, 513, 2821, 3021], [1763, 1912, 2280]] | [[432, 433, 1912, 2651], [512, 2280, 2821, 3021]] | [[432, 433, 1912, 2651], [512, 513], [1763, 2280, 2821, 3021]] | [[432, 433, 1912, 2651], [512, 513, 3021], [1763, 2280, 2821]] | [[432, 1912, 2280, 2651], [512, 513, 2821, 3021]] | [[432, 433], [512, 513, 2821, 3021], [1763, 1912, 2280, 2651]] | [[432, 433, 1912, 2651], [512, 513, 2821, 3021], [1763, 2026, 2280]]
+  greedy: [[432, 433, 1912, 2651], [512, 513, 2821, 3021], [1763, 2026, 2280]]
+
+--- component of 12 records, 14 R-Swoosh variants ---
+  [364] src=http://data.nytimes.com/ entity=C929         Niagara Falls (Ontario)
+  [365] src=http://sws.geonames.org/ entity=C929         Niagara Falls
+  [540] src=http://data.nytimes.com/ entity=C1365        Niagara Falls (NY)
+  [541] src=http://rdf.freebase.com/ entity=C1365        niagara falls new york
+  [745] src=http://rdf.freebase.com/ entity=C929         niagara falls ontario
+  [938] src=http://data.nytimes.com/ entity=C2365        Seneca Falls (NY)
+  [939] src=http://dbpedia.org/ entity=C2365        Seneca Falls (village), New York
+  [1850] src=http://dbpedia.org/ entity=C929         Niagara Falls, Ontario
+  [2514] src=http://sws.geonames.org/ entity=C1365        Niagara Falls
+  [2565] src=http://sws.geonames.org/ entity=C2365        Seneca Falls
+  [2609] src=http://dbpedia.org/ entity=C1365        Niagara Falls, New York
+  [2737] src=http://rdf.freebase.com/ entity=C2365        seneca falls new york
+    score(364,365) = 0.746
+    score(364,541) = 0.632
+    score(364,745) = 0.823
+    score(364,1850) = 0.799
+    score(364,2514) = 0.738
+    score(364,2609) = 0.621
+    score(365,540) = 0.832
+    score(365,541) = 0.752
+    score(365,745) = 0.752
+    score(365,1850) = 0.724
+    score(365,2609) = 0.719
+    score(540,541) = 0.724
+    score(540,745) = 0.677
+    score(540,1850) = 0.670
+    score(540,2514) = 0.840
+    score(540,2609) = 0.696
+    score(541,1850) = 0.625
+    score(541,2514) = 0.760
+    score(541,2609) = 0.894
+    score(745,1850) = 0.887
+    score(745,2514) = 0.747
+    score(745,2609) = 0.622
+    score(938,939) = 0.662
+    score(938,2565) = 0.841
+    score(938,2737) = 0.714
+    score(939,2565) = 0.649
+    score(939,2737) = 0.779
+    score(1850,2514) = 0.724
+    score(2514,2609) = 0.719
+    score(2565,2737) = 0.757
+    score(2609,2737) = 0.589
+  R-Swoosh variants: [[364, 745, 2514, 2609], [365, 540, 541, 1850], [938, 939, 2565, 2737]] | [[364, 541, 2514, 2609], [365, 540, 745, 1850], [938, 939, 2565, 2737]] | [[364, 365, 745, 2609], [540, 541, 1850, 2514], [938, 939, 2565, 2737]] | [[364, 541, 1850, 2514], [365, 540, 745, 2609], [938, 939, 2565, 2737]] | [[364, 2514, 2609, 2737], [365, 745], [540, 541, 1850], [938, 939, 2565]] | [[364, 2514, 2609, 2737], [365, 540, 745, 1850], [938, 939, 2565]] | [[364, 365, 745, 1850], [540, 541, 2514, 2609], [938, 939, 2565, 2737]] | [[364, 745, 1850, 2514], [365, 938, 2609, 2737], [540, 541], [939, 2565]] | [[364, 2565, 2609, 2737], [365, 540, 745, 1850], [541, 2514], [938, 939]] | [[364, 365, 2609, 2737], [540, 541, 1850, 2514], [938, 939, 2565]] | [[364, 541, 1850, 2514], [365, 540, 745], [938, 2565, 2609, 2737]] | [[364, 365, 541, 1850], [540, 745, 2514, 2609], [938, 939, 2565, 2737]] | [[364, 745, 1850, 2514], [365, 540, 2609, 2737], [938, 939, 2565]] | [[364, 365, 541, 2609], [540, 745, 1850, 2514], [938, 939, 2565, 2737]]
+  greedy: [[364, 365, 745, 1850], [540, 541, 2514, 2609], [938, 939, 2565, 2737]]
+
+--- component of 15 records, 8 R-Swoosh variants ---
+  [470] src=http://data.nytimes.com/ entity=C1197        Manchester (NH)
+  [471] src=http://sws.geonames.org/ entity=C1197        Manchester
+  [962] src=http://rdf.freebase.com/ entity=C1197        manchester
+  [1048] src=http://data.nytimes.com/ entity=C2668        Manchester (England)
+  [1049] src=http://dbpedia.org/ entity=C2668        Manchester
+  [1104] src=http://data.nytimes.com/ entity=C2810        Portsmouth (NH)
+  [1105] src=http://rdf.freebase.com/ entity=C2810        portsmouth new hampshire
+  [1117] src=http://dbpedia.org/ entity=C2810        Portsmouth, New Hampshire
+  [1370] src=http://sws.geonames.org/ entity=C2668        Manchester
+  [1726] src=http://data.nytimes.com/ entity=C4316        Manchester (Vt)
+  [2388] src=http://dbpedia.org/ entity=C1197        Manchester, New Hampshire
+  [2481] src=http://sws.geonames.org/ entity=C2810        Portsmouth
+  [2575] src=http://rdf.freebase.com/ entity=C2668        manchester united kingdom
+  [2952] src=http://sws.geonames.org/ entity=C4316        Manchester
+  [2990] src=http://dbpedia.org/ entity=C4316        Manchester (town), Vermont
+    score(470,471) = 0.770
+    score(470,962) = 0.770
+    score(470,2388) = 0.600
+    score(471,962) = 1.000
+    score(471,2388) = 0.583
+    score(962,2388) = 0.583
+    score(1048,1049) = 0.681
+    score(1048,1370) = 0.692
+    score(1048,2575) = 0.586
+    score(1049,1370) = 0.984
+    score(1049,2575) = 0.645
+    score(1104,1105) = 0.638
+    score(1104,1117) = 0.617
+    score(1104,2481) = 0.793
+    score(1105,1117) = 0.899
+    score(1105,2388) = 0.576
+    score(1105,2481) = 0.653
+    score(1117,2481) = 0.619
+    score(1370,2388) = 0.583
+    score(1370,2575) = 0.654
+    score(1726,2952) = 0.702
+    score(1726,2990) = 0.595
+    score(2388,2952) = 0.583
+  R-Swoosh variants: [[470, 471, 962], [1048, 1049, 1370, 2575], [1104, 1105, 2388, 2952], [1117, 2481], [1726, 2990]] | [[470, 471], [962, 1726, 2388, 2952], [1048, 1049, 1370, 2575], [1104, 1105, 1117, 2481]] | [[470, 1105, 2388, 2952], [471, 962], [1048, 1049, 1370, 2575], [1104, 1117, 2481], [1726, 2990]] | [[470, 962, 2388, 2952], [1048, 1049, 1370, 2575], [1104, 1105, 1117, 2481], [1726, 2990]] | [[470, 2388, 2952], [471, 962], [1048, 1049, 1370, 2575], [1104, 1105, 1117, 2481], [1726, 2990]] | [[470, 962, 1370, 2388], [1048, 1049, 2575], [1104, 1105, 1117, 2481], [1726, 2952, 2990]] | [[470, 471, 962], [1048, 1049, 1370, 2575], [1104, 1105, 1117, 2481], [1726, 2990], [2388, 2952]] | [[470, 471, 962, 2388], [1048, 1049, 1370, 2575], [1104, 1105, 1117, 2481], [1726, 2952, 2990]]
+  greedy: [[470, 471, 962, 2388], [1048, 1049, 1370, 2575], [1104, 1105, 1117, 2481], [1726, 2952, 2990]]
+
+--- component of 16 records, 22 R-Swoosh variants ---
+  [85] src=http://data.nytimes.com/ entity=C200         Ocean City (NJ)
+  [86] src=http://rdf.freebase.com/ entity=C200         ocean city new jersey
+  [507] src=http://data.nytimes.com/ entity=C1275        Ocean City (Md)
+  [508] src=http://dbpedia.org/ entity=C1275        Ocean City, Maryland
+  [612] src=http://dbpedia.org/ entity=C200         Ocean City, New Jersey
+  [616] src=http://sws.geonames.org/ entity=C200         Ocean City
+  [623] src=http://data.nytimes.com/ entity=C1552        Jersey City (NJ)
+  [624] src=http://sws.geonames.org/ entity=C1552        Jersey City
+  [860] src=http://rdf.freebase.com/ entity=C1275        ocean city
+  [1342] src=http://dbpedia.org/ entity=C1552        Jersey City, New Jersey
+  [1758] src=http://data.nytimes.com/ entity=C4414        Ocean Grove (NJ)
+  [1759] src=http://rdf.freebase.com/ entity=C4414        ocean grove new jersey
+  [2021] src=http://sws.geonames.org/ entity=C1275        Ocean City
+  [2536] src=http://rdf.freebase.com/ entity=C1552        jersey city
+  [2610] src=http://sws.geonames.org/ entity=C4414        Ocean Grove
+  [3043] src=http://dbpedia.org/ entity=C4414        Ocean Grove, New Jersey
+    score(85,86) = 0.676
+    score(85,508) = 0.595
+    score(85,612) = 0.656
+    score(85,616) = 0.786
+    score(86,612) = 0.891
+    score(86,616) = 0.683
+    score(86,1342) = 0.647
+    score(86,3043) = 0.622
+    score(507,508) = 0.645
+    score(507,612) = 0.600
+    score(507,860) = 0.775
+    score(507,2021) = 0.775
+    score(508,616) = 0.644
+    score(508,860) = 0.644
+    score(508,2021) = 0.644
+    score(612,616) = 0.646
+    score(612,624) = 0.561
+    score(612,860) = 0.646
+    score(612,1759) = 0.629
+    score(612,2021) = 0.646
+    score(612,2536) = 0.561
+    score(623,624) = 0.825
+    score(623,1342) = 0.707
+    score(623,2536) = 0.825
+    score(624,1342) = 0.764
+    score(624,2536) = 1.000
+    score(860,2021) = 1.000
+    score(1342,2536) = 0.764
+    score(1758,1759) = 0.690
+    score(1758,2610) = 0.799
+    score(1758,3043) = 0.668
+    score(1759,2610) = 0.715
+    score(1759,3043) = 0.896
+    score(2610,3043) = 0.670
+  R-Swoosh variants: [[85, 86, 616, 1342], [507, 508, 860, 2021], [612, 623, 624, 2536], [1758, 1759, 2610, 3043]] | [[85, 612, 860, 2021], [86, 507, 508, 616], [623, 624, 1342, 2536], [1758, 1759, 2610, 3043]] | [[85, 86, 616, 1342], [507, 508, 860], [612, 1758, 1759, 2021], [623, 624, 2536], [2610, 3043]] | [[85, 612, 624, 1759], [86, 616, 1342], [507, 508, 860, 2021], [623, 2536], [1758, 2610, 3043]] | [[85, 86, 508, 616], [507, 612, 860, 2021], [623, 624, 1342, 2536], [1758, 1759, 2610, 3043]] | [[85, 86, 616, 3043], [507, 612, 860, 2021], [623, 624, 1342, 2536], [1758, 1759, 2610]] | [[85, 86, 616, 3043], [507, 508, 860, 2021], [612, 1758, 1759, 2610], [623, 624, 1342, 2536]] | [[85, 86, 2610, 3043], [507, 612, 860, 2021], [508, 616], [623, 624, 1342, 2536], [1758, 1759]] | [[85, 86, 616, 3043], [507, 508, 860, 2021], [612, 623, 624, 1759], [1342, 2536], [1758, 2610]] | [[85, 508, 860, 2021], [86, 616, 623, 1342], [507, 612, 624, 2536], [1758, 1759, 2610, 3043]] | [[85, 508, 616], [86, 1758, 2610, 3043], [507, 612, 860, 2021], [623, 624, 1342, 2536]] | [[85, 612, 616, 1759], [86, 623, 624, 1342], [507, 508, 860, 2021], [1758, 2610, 3043]] | [[85, 508, 616, 860], [86, 507, 612, 2021], [623, 624, 1342, 2536], [1758, 1759, 2610, 3043]] | [[85, 508, 860], [86, 616, 1342], [507, 2021], [612, 623, 624, 2536], [1758, 1759, 2610, 3043]] | [[85, 86, 624, 1342], [507, 508, 860, 2021], [612, 1758, 1759, 2610], [623, 2536]] | [[85, 86, 612, 616], [507, 508, 860, 2021], [623, 624, 1342, 2536], [1758, 1759, 2610, 3043]] | [[85, 612, 624, 2536], [86, 616, 623, 1342], [507, 508, 860, 2021], [1758, 1759, 2610, 3043]] | [[85, 612, 2021, 2536], [86, 623, 624, 1342], [507, 508, 616, 860], [1758, 1759, 2610, 3043]] | [[85, 508, 860, 2021], [86, 623, 624, 1342], [507, 612, 616, 2536], [1758, 1759, 2610, 3043]] | [[85, 612, 616, 1759], [86, 1758, 2610, 3043], [507, 508, 860, 2021], [623, 624, 1342, 2536]] | [[85, 508, 616, 860], [86, 623, 624, 1342], [507, 612, 2021, 2536], [1758, 1759, 2610, 3043]] | [[85, 86, 508, 2021], [507, 612, 616, 860], [623, 624, 1342, 2536], [1758, 1759, 2610, 3043]]
+  greedy: [[85, 86, 612, 616], [507, 508, 860, 2021], [623, 624, 1342, 2536], [1758, 1759, 2610, 3043]]
+
+--- component of 16 records, 20 R-Swoosh variants ---
+  [261] src=http://data.nytimes.com/ entity=C645         Milford (Pa)
+  [262] src=http://dbpedia.org/ entity=C645         Milford, Pennsylvania
+  [394] src=http://data.nytimes.com/ entity=C1004        New Milford (Conn)
+  [395] src=http://rdf.freebase.com/ entity=C1004        new milford
+  [436] src=http://data.nytimes.com/ entity=C1119        Oxford (Conn)
+  [437] src=http://dbpedia.org/ entity=C1119        Oxford, Connecticut
+  [446] src=http://sws.geonames.org/ entity=C645         Milford
+  [637] src=http://rdf.freebase.com/ entity=C1119        oxford connecticut
+  [1474] src=http://dbpedia.org/ entity=C1004        New Milford, Connecticut
+  [2073] src=http://data.nytimes.com/ entity=C5157        Milford (Conn)
+  [2074] src=http://dbpedia.org/ entity=C5157        Milford, Connecticut
+  [2085] src=http://sws.geonames.org/ entity=C1119        Oxford
+  [2350] src=http://rdf.freebase.com/ entity=C645         milford pennsylvania
+  [2857] src=http://sws.geonames.org/ entity=C1004        New Milford
+  [2931] src=http://rdf.freebase.com/ entity=C5157        milford connecticut
+  [3012] src=http://sws.geonames.org/ entity=C5157        Milford
+    score(261,262) = 0.602
+    score(261,446) = 0.751
+    score(261,2074) = 0.570
+    score(261,2350) = 0.624
+    score(262,446) = 0.575
+    score(262,2350) = 0.888
+    score(262,3012) = 0.575
+    score(394,395) = 0.769
+    score(394,1474) = 0.634
+    score(394,2857) = 0.769
+    score(395,1474) = 0.663
+    score(395,2857) = 1.000
+    score(436,637) = 0.564
+    score(436,2085) = 0.692
+    score(437,637) = 0.875
+    score(437,2931) = 0.571
+    score(446,2074) = 0.591
+    score(446,2350) = 0.608
+    score(637,2074) = 0.580
+    score(637,2085) = 0.579
+    score(1474,2857) = 0.663
+    score(1474,2931) = 0.770
+    score(2073,2074) = 0.573
+    score(2073,2931) = 0.609
+    score(2073,3012) = 0.704
+    score(2074,2931) = 0.882
+    score(2074,3012) = 0.591
+    score(2931,3012) = 0.635
+  R-Swoosh variants: [[261, 446], [262, 2073, 2350, 3012], [394, 395, 1474, 2857], [436, 637, 2074, 2085], [437, 2931]] | [[261, 446, 2350], [262, 2073, 2931, 3012], [394, 395, 1474, 2857], [436, 637, 2074, 2085]] | [[261, 262, 446, 2350], [394, 395, 2857], [436, 637, 2074, 2085], [1474, 2073, 2931, 3012]] | [[262, 2073, 2350, 3012], [394, 395], [436, 446, 637, 2074], [1474, 2857, 2931]] | [[261, 446, 2074], [262, 2073, 2350, 3012], [394, 1474, 2857, 2931], [436, 437, 637, 2085]] | [[261, 262, 446, 2350], [394, 395, 1474, 2857], [436, 437, 637, 2085], [2073, 2074, 2931, 3012]] | [[261, 446, 2074, 2350], [394, 1474, 2931, 3012], [395, 2857], [436, 437, 637, 2085]] | [[261, 262], [394, 1474, 2931, 3012], [395, 2857], [436, 437, 637, 2085], [446, 2073, 2074, 2350]] | [[261, 446, 2074, 2350], [394, 395, 2857], [436, 437, 637, 2085], [1474, 2073, 2931, 3012]] | [[261, 2074, 2350, 3012], [262, 446], [394, 395, 1474, 2857], [436, 437, 637, 2085], [2073, 2931]] | [[261, 262, 446, 2350], [394, 395, 1474, 2857], [437, 2931, 3012], [637, 2073, 2074, 2085]] | [[261, 262, 446, 2350], [394, 395, 1474, 2857], [436, 2085], [437, 2931], [637, 2073, 2074, 3012]] | [[261, 262, 446, 2350], [394, 395], [436, 637, 2074, 2085], [1474, 2073, 2857, 2931]] | [[261, 262, 446, 2350], [394, 395, 1474, 2857], [436, 637, 2074, 2085], [437, 2073, 2931, 3012]] | [[261, 446, 2074, 2350], [262, 2073, 2931, 3012], [394, 395, 1474, 2857], [436, 437, 637, 2085]] | [[261, 262, 2350, 3012], [394, 395, 1474, 2857], [436, 437, 637, 2085], [446, 2073, 2074, 2931]] | [[261, 446, 2074, 2931], [262, 2073, 2350, 3012], [394, 395, 1474, 2857], [436, 437, 637, 2085]] | [[261, 262, 2350], [394, 395, 2857], [436, 437, 637, 2085], [446, 2074], [1474, 2073, 2931, 3012]] | [[261, 446, 2074, 2350], [394, 395, 1474, 2857], [436, 637, 2085], [437, 2073, 2931, 3012]] | [[261, 446, 2350], [262, 2931, 3012], [394, 395, 1474, 2857], [637, 2073, 2074, 2085]]
+  greedy: [[261, 262, 446, 2350], [394, 395, 1474, 2857], [436, 437, 637, 2085], [2073, 2074, 2931, 3012]]
+
+--- component of 23 records, 26 R-Swoosh variants ---
+  [275] src=http://data.nytimes.com/ entity=C682         Rochester (NY)
+  [276] src=http://rdf.freebase.com/ entity=C682         rochester
+  [549] src=http://rdf.freebase.com/ entity=C1385        new castle new york
+  [698] src=http://data.nytimes.com/ entity=C1792        New Castle (Del)
+  [699] src=http://sws.geonames.org/ entity=C1792        New Castle
+  [1437] src=http://data.nytimes.com/ entity=C3651        Northport (NY)
+  [1438] src=http://dbpedia.org/ entity=C3651        Northport, New York
+  [1569] src=http://dbpedia.org/ entity=C1385        New Castle, New York
+  [1764] src=http://sws.geonames.org/ entity=C4423        New York
+  [1768] src=http://rdf.freebase.com/ entity=C4434        new york county
+  [1871] src=http://sws.geonames.org/ entity=C682         Rochester
+  [2120] src=http://rdf.freebase.com/ entity=C3651        northport new york
+  [2207] src=http://data.nytimes.com/ entity=C4423        New York City
+  [2208] src=http://dbpedia.org/ entity=C4423        New York City
+  [2361] src=http://sws.geonames.org/ entity=C3651        Northport
+  [2482] src=http://rdf.freebase.com/ entity=C1792        new castle delaware
+  [2646] src=http://dbpedia.org/ entity=C682         Rochester, New York
+  [2757] src=http://data.nytimes.com/ entity=C6864        Jamesport (NY)
+  [2758] src=http://sws.geonames.org/ entity=C6864        Jamesport
+  [2782] src=http://dbpedia.org/ entity=C6864        Jamesport, New York
+  [2833] src=http://rdf.freebase.com/ entity=C4423        new york
+  [2915] src=http://rdf.freebase.com/ entity=C6864        jamesport
+  [2986] src=http://dbpedia.org/ entity=C1792        New Castle, Delaware
+    score(275,276) = 0.798
+    score(275,1871) = 0.798
+    score(275,2646) = 0.647
+    score(276,1871) = 1.000
+    score(276,2646) = 0.662
+    score(549,1569) = 0.867
+    score(698,699) = 0.746
+    score(698,1569) = 0.571
+    score(698,2482) = 0.576
+    score(699,1569) = 0.684
+    score(699,2482) = 0.652
+    score(699,2986) = 0.614
+    score(1437,1438) = 0.638
+    score(1437,2120) = 0.665
+    score(1437,2361) = 0.766
+    score(1438,1764) = 0.562
+    score(1438,2120) = 0.872
+    score(1438,2361) = 0.631
+    score(1438,2833) = 0.562
+    score(1569,1764) = 0.576
+    score(1569,2833) = 0.576
+    score(1764,1768) = 0.581
+    score(1764,2207) = 0.795
+    score(1764,2208) = 0.794
+    score(1764,2646) = 0.552
+    score(1764,2833) = 1.000
+    score(1768,2207) = 0.579
+    score(1768,2208) = 0.578
+    score(1871,2646) = 0.662
+    score(2120,2361) = 0.668
+    score(2120,2782) = 0.550
+    score(2207,2208) = 0.998
+    score(2207,2833) = 0.795
+    score(2208,2833) = 0.794
+    score(2482,2986) = 0.884
+    score(2646,2833) = 0.552
+    score(2757,2758) = 0.776
+    score(2757,2782) = 0.649
+    score(2757,2915) = 0.770
+    score(2758,2782) = 0.643
+    score(2758,2915) = 0.993
+    score(2782,2915) = 0.643
+  R-Swoosh variants: [[275, 276], [698, 1569, 1764, 2482], [699, 2986], [1437, 1438, 2120, 2361], [1768, 2208], [1871, 2207, 2646, 2833], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [698, 699, 2482, 2986], [1437, 1438, 2361], [1569, 2833], [1764, 1768, 2207, 2208], [2120, 2757, 2758, 2782]] | [[275, 276, 1871, 2646], [549, 1569], [698, 699, 2482, 2986], [1437, 1438, 2120, 2361], [1764, 2208, 2833], [1768, 2207], [2757, 2758, 2782, 2915]] | [[275, 276, 1871], [549, 698, 699, 1569], [1437, 1438, 2120, 2361], [1764, 1768, 2207, 2646], [2208, 2833], [2482, 2986], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [549, 1569], [698, 699, 2482, 2986], [1437, 2361], [1438, 1764, 2207, 2833], [1768, 2208], [2120, 2757, 2758, 2782]] | [[275, 276, 1871, 2646], [549, 699, 1569], [698, 2482, 2986], [1437, 2361], [1438, 1764, 2120, 2207], [1768, 2208], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [698, 699, 2482, 2986], [1437, 2120], [1438, 2361, 2833], [1569, 1764, 1768, 2207], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [698, 699, 2482, 2986], [1437, 1438, 2120, 2361], [1569, 1764, 1768, 2207], [2208, 2833], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [698, 699, 1569, 2833], [1437, 1438, 2361], [1764, 1768, 2207, 2208], [2120, 2758, 2782], [2482, 2986], [2757, 2915]] | [[275, 276, 1871, 2646], [549, 699, 1569], [698, 2482, 2986], [1437, 1438, 2120, 2361], [1764, 1768, 2207, 2208], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [549, 1569, 1764, 2207], [698, 699, 2482, 2986], [1437, 1438, 2361, 2833], [1768, 2208], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [698, 699, 1569, 2482], [1437, 1438, 2120, 2361], [1764, 2833], [1768, 2207, 2208], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [549, 698, 1569], [699, 2482, 2986], [1437, 2120, 2361, 2782], [1438, 1764, 1768, 2207], [2208, 2833], [2757, 2758, 2915]] | [[275, 276, 1871, 2646], [698, 699, 2482, 2986], [1437, 2120, 2361, 2782], [1569, 1764, 1768, 2207], [2208, 2833], [2757, 2758, 2915]] | [[275, 276, 1871], [549, 1569], [698, 699, 2482, 2986], [1437, 1438, 2120, 2361], [1764, 1768, 2207, 2646], [2208, 2833], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [549, 698, 699, 1569], [1437, 1438, 2361, 2833], [1764, 1768, 2207, 2208], [2482, 2986], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [698, 699, 1569, 2482], [1437, 1438, 2361], [1764, 2207, 2208, 2833], [2120, 2757, 2758, 2782]] | [[275, 1871, 2646, 2833], [549, 698, 1569, 1764], [699, 2482, 2986], [1437, 1438, 2120, 2361], [1768, 2207, 2208], [2757, 2758, 2782, 2915]] | [[275, 276, 1871], [549, 698, 1569], [699, 2482, 2986], [1437, 2120, 2361, 2782], [1764, 2207, 2646, 2833], [1768, 2208], [2757, 2758, 2915]] | [[275, 276, 1871, 2646], [549, 1569], [698, 699, 2482, 2986], [1437, 1438, 2120, 2361], [1764, 2207, 2208, 2833], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [698, 699, 1569, 2833], [1437, 1438, 1764, 1768], [2120, 2361], [2207, 2208], [2482, 2986], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [549, 698, 699, 1569], [1437, 1438, 2120, 2361], [1764, 1768, 2207, 2208], [2482, 2986], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [698, 1569, 2833], [699, 2482, 2986], [1437, 1438, 2120, 2361], [1764, 1768, 2207, 2208], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [549, 698, 1569, 1764], [699, 2482, 2986], [1437, 1438, 2120, 2361], [2207, 2208, 2833], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [698, 699, 2482, 2986], [1437, 1438, 2361, 2833], [1569, 1764, 1768, 2207], [2757, 2758, 2782, 2915]] | [[275, 276, 1871, 2646], [698, 699, 1569, 2482], [1437, 2120, 2361], [1438, 1764, 2207, 2833], [1768, 2208], [2757, 2758, 2782, 2915]]
+  greedy: [[275, 276, 1871, 2646], [549, 698, 699, 1569], [1437, 1438, 2120, 2361], [1764, 2207, 2208, 2833], [2482, 2986], [2757, 2758, 2782, 2915]]
+
+--- component of 24 records, 29 R-Swoosh variants ---
+  [12] src=http://data.nytimes.com/ entity=C24          San Jose (Calif)
+  [13] src=http://dbpedia.org/ entity=C24          San Jose, California
+  [528] src=http://data.nytimes.com/ entity=C1335        Santa Barbara (Calif)
+  [529] src=http://rdf.freebase.com/ entity=C1335        santa barbara
+  [1428] src=http://data.nytimes.com/ entity=C3627        San Jose (Costa Rica)
+  [1429] src=http://dbpedia.org/ entity=C3627        San Jose, Costa Rica
+  [1678] src=http://data.nytimes.com/ entity=C4221        San Jose del Cabo (Mexico)
+  [1679] src=http://rdf.freebase.com/ entity=C4221        san jose del cabo
+  [1760] src=http://data.nytimes.com/ entity=C4416        Santa Cruz (Calif)
+  [1761] src=http://sws.geonames.org/ entity=C4416        Santa Cruz
+  [1843] src=http://data.nytimes.com/ entity=C4605        Santa Monica (Calif)
+  [1844] src=http://sws.geonames.org/ entity=C4605        Santa Monica
+  [2031] src=http://rdf.freebase.com/ entity=C4416        santa cruz
+  [2176] src=http://sws.geonames.org/ entity=C3627        San José
+  [2219] src=http://dbpedia.org/ entity=C4605        Santa Monica, California
+  [2254] src=http://sws.geonames.org/ entity=C1335        Santa Barbara
+  [2263] src=http://dbpedia.org/ entity=C4221        San Jose del Cabo
+  [2455] src=http://rdf.freebase.com/ entity=C4605        santa monica california
+  [2471] src=http://dbpedia.org/ entity=C4416        Santa Cruz, California
+  [2555] src=http://sws.geonames.org/ entity=C4221        San José del Cabo
+  [2726] src=http://dbpedia.org/ entity=C5707        Santa Ynez, California
+  [2754] src=http://rdf.freebase.com/ entity=C24          san jose
+  [2864] src=http://sws.geonames.org/ entity=C24          San Jose
+  [2884] src=http://dbpedia.org/ entity=C1335        Santa Barbara, California
+    score(12,13) = 0.671
+    score(12,2754) = 0.670
+    score(12,2864) = 0.700
+    score(13,2176) = 0.607
+    score(13,2455) = 0.562
+    score(13,2754) = 0.636
+    score(13,2864) = 0.636
+    score(528,529) = 0.763
+    score(528,2254) = 0.764
+    score(528,2884) = 0.719
+    score(529,2254) = 0.999
+    score(529,2884) = 0.694
+    score(1428,1429) = 0.782
+    score(1428,2176) = 0.558
+    score(1429,2176) = 0.567
+    score(1429,2754) = 0.596
+    score(1429,2864) = 0.596
+    score(1678,1679) = 0.801
+    score(1678,2263) = 0.801
+    score(1678,2555) = 0.705
+    score(1679,2263) = 1.000
+    score(1679,2555) = 0.842
+    score(1760,1761) = 0.737
+    score(1760,2031) = 0.736
+    score(1760,2471) = 0.698
+    score(1761,2031) = 0.999
+    score(1761,2471) = 0.668
+    score(1843,1844) = 0.763
+    score(1843,2219) = 0.717
+    score(1843,2455) = 0.747
+    score(1844,2219) = 0.696
+    score(1844,2455) = 0.752
+    score(2031,2471) = 0.668
+    score(2176,2263) = 0.552
+    score(2219,2455) = 0.891
+    score(2254,2884) = 0.694
+    score(2263,2555) = 0.857
+    score(2263,2754) = 0.627
+    score(2263,2864) = 0.627
+    score(2455,2471) = 0.616
+    score(2455,2726) = 0.575
+    score(2455,2884) = 0.603
+    score(2754,2864) = 0.957
+  R-Swoosh variants: [[12, 13, 2754, 2864], [528, 529, 2254, 2884], [1428, 1429, 2176], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219, 2455]] | [[12, 1429, 2754, 2864], [13, 2455], [528, 529, 2254, 2884], [1678, 1679, 2176, 2263], [1760, 1761, 2031, 2471], [1843, 1844, 2219]] | [[12, 13, 2176, 2754], [528, 529, 2254, 2884], [1428, 1429, 2864], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2455, 2726]] | [[12, 13, 2754], [528, 529, 2254, 2884], [1428, 1429, 2864], [1678, 1679, 2176, 2263], [1760, 1761, 2031, 2471], [1843, 2219], [1844, 2455, 2726]] | [[12, 1429, 2176, 2754], [13, 2864], [528, 2254, 2455, 2884], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219]] | [[12, 13, 2754, 2864], [528, 2254, 2455, 2884], [1428, 1429, 2176], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219]] | [[12, 13, 2754, 2864], [528, 529, 2254, 2884], [1428, 1679, 2176, 2263], [1678, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219, 2455]] | [[12, 2263, 2555, 2754], [13, 2176], [528, 529, 2254, 2884], [1428, 1429, 2864], [1678, 1679], [1760, 1761, 2031, 2471], [1843, 1844, 2219, 2455]] | [[12, 2263, 2754, 2864], [528, 529, 2254, 2884], [1428, 1429, 2176], [1678, 1679, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219, 2455]] | [[13, 1428, 2176, 2754], [528, 1844, 2455, 2884], [529, 2254], [1678, 1679, 2263, 2864], [1760, 1761, 2031, 2471], [1843, 2219]] | [[12, 13, 2864], [528, 529, 2254, 2884], [1428, 1429, 2754], [1678, 1679, 2176, 2263], [1760, 1761, 2031, 2471], [1843, 1844, 2455, 2726]] | [[12, 13, 2455, 2864], [528, 529, 2254, 2884], [1428, 1429, 2176, 2754], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219]] | [[12, 13, 2864], [528, 529, 2254, 2884], [1428, 1429], [1678, 2176, 2263, 2754], [1679, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2455, 2726]] | [[12, 13, 2176, 2754], [528, 529, 2254, 2884], [1428, 1429, 2864], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219, 2455]] | [[12, 13, 2754, 2864], [528, 529, 2254, 2884], [1428, 1679, 2176, 2263], [1678, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219], [2455, 2726]] | [[12, 13], [528, 529, 2254, 2884], [1428, 1429, 2864], [1678, 2176, 2263, 2754], [1679, 2555], [1760, 1761, 2031], [1843, 1844, 2455, 2471]] | [[12, 13, 2864], [528, 529, 2254, 2884], [1428, 1429, 2176, 2754], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219, 2455]] | [[12, 13, 2176, 2754], [528, 529, 2254, 2884], [1428, 1429, 2864], [1678, 1679, 2263, 2555], [1760, 1761, 2031], [1843, 1844, 2455, 2471]] | [[12, 13, 2754], [528, 529, 2254, 2884], [1428, 1429, 2864], [1678, 1679, 2176, 2263], [1760, 1761, 2031, 2471], [1843, 1844, 2455, 2726]] | [[12, 2263, 2555, 2754], [13, 1843, 2176, 2455], [528, 529, 2254, 2884], [1428, 1429, 2864], [1678, 1679], [1760, 1761, 2031, 2471], [1844, 2219]] | [[12, 13, 2864], [528, 529, 2254, 2884], [1428, 1429, 2176, 2754], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2455, 2726]] | [[12, 2263, 2754, 2864], [528, 529, 2254, 2884], [1428, 1429, 2176], [1678, 1679, 2555], [1760, 2031], [1761, 1843, 2455, 2471], [1844, 2219]] | [[12, 13, 2754, 2864], [528, 529, 2254, 2884], [1428, 1429, 2176], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219], [2455, 2726]] | [[12, 1679, 2263, 2864], [13, 1428, 2176, 2754], [528, 529, 2254, 2884], [1678, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219], [2455, 2726]] | [[12, 13, 2754, 2864], [528, 529, 2254, 2884], [1428, 1679, 2176, 2263], [1678, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2455, 2726]] | [[12, 13, 2176, 2754], [528, 529, 2254], [1428, 1429, 2864], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2455, 2884]] | [[12, 1429, 2754, 2864], [13, 1428, 2176], [528, 529, 2254, 2884], [1678, 1679, 2263, 2555], [1760, 1844, 2455, 2471], [1761, 2031], [1843, 2219]] | [[12, 13, 1844, 2455], [528, 529, 2254, 2884], [1428, 1429, 2754, 2864], [1678, 1679, 2176, 2263], [1760, 1761, 2031, 2471], [1843, 2219]] | [[12, 1429, 2754, 2864], [528, 529, 2254, 2884], [1428, 1679, 2176, 2263], [1678, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219, 2455]]
+  greedy: [[12, 13, 2754, 2864], [528, 529, 2254, 2884], [1428, 1429, 2176], [1678, 1679, 2263, 2555], [1760, 1761, 2031, 2471], [1843, 1844, 2219, 2455]]
+
+25 disagreeing components with 3+ records in total

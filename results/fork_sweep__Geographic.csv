@@ -1,0 +1,8 @@
+dataset,K,theta,components,sc_components,rep_components,rs_distinct,rs_mean_1_minus_ari,rs_disagree_sc,rs_disagree_rep,mb_single_distinct
+Geographic,4,0.2,135,127,8,30,0.430281,0,8,1
+Geographic,4,0.3,301,281,20,30,0.27847,0,20,1
+Geographic,4,0.4,514,477,37,30,0.135226,0,37,1
+Geographic,4,0.5,691,657,34,30,0.056329,0,34,1
+Geographic,4,0.6,769,754,15,30,0.01884,0,15,1
+Geographic,4,0.7,787,781,6,30,0.006656,0,6,1
+Geographic,4,0.8,739,737,2,8,0.001501,0,2,1

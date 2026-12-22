@@ -1,0 +1,12 @@
+dataset,theta_star,matched_records,tied_best,tied_fork
+Geographic,0.2,3040,318,4
+NCVoters-5,0.6,1251,903,0
+NCVoters-10,0.6,1417,1111,0
+Alaska-camera,0.25,874,0,0
+Alaska-monitor,0.4,1231,0,0
+"Geographic-hard(c0.4,s0.3)",0.3,3621,345,6
+"NCVoters-5-hard(c0.4,s0.3)",0.6,1484,343,1
+Synth-K5-rho0.0,0.5,1145,34,0
+Synth-K5-rho0.1,0.45,1277,37,0
+Synth-K5-rho0.2,0.45,1349,5,0
+Synth-K5-rho0.4,0.5,1548,36,0
