@@ -96,4 +96,6 @@ Run the scripts in this order, because later ones read `results/rq12.csv` (the t
 
 ## Licence and citation
 
-[TO DECIDE BEFORE RELEASE: a licence for the code, and the citation once the author list is final.]
+The code is released under the [MIT licence](LICENSE). The datasets keep their own licences, listed in the data table above, and so do the short record excerpts in some files in `results/`.
+
+[TO DECIDE BEFORE RELEASE: the citation, once the author list is final.]
