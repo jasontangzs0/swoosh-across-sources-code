@@ -98,4 +98,16 @@ Run the scripts in this order, because later ones read `results/rq12.csv` (the t
 
 The code is released under the [MIT licence](LICENSE). The datasets keep their own licences, listed in the data table above, and so do the short record excerpts in some files in `results/`.
 
-[TO DECIDE BEFORE RELEASE: the citation, once the author list is final.]
+If you use this code, please cite the paper:
+
+> Mayank Kejriwal and Zhisheng Tang. *Swoosh Across Sources: Generic Entity Resolution over Duplicate-Free Data Sources*. Manuscript, 2026.
+
+```bibtex
+@misc{KejriwalTang2026Swoosh,
+  author = {Mayank Kejriwal and Zhisheng Tang},
+  title  = {Swoosh Across Sources: Generic Entity Resolution over Duplicate-Free Data Sources},
+  year   = {2026},
+  note   = {Manuscript},
+  url    = {https://github.com/jasontangzs0/swoosh-across-sources-code}
+}
+```
